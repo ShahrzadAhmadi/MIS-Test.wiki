@@ -1,5 +1,8 @@
 [](Aspose.Words.658c190e-eca1-4c4d-adf8-df3640b0f9a6.001.png)دانشکده مهندسی صنایع – دانشگاه صنعتی شریف 
 
+![VoteForm_Result](https://github.com/ShahrzadAhmadi/MIS-Test/assets/150335336/b8fa60e4-d7b3-47a3-ba6b-ec66d8bd0827)
+
+
 نیم‌سال تحصیلی 1/0203
 
 **سیستم‌های اطلاعاتی مدیریت (21972)**            
